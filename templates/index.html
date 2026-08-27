@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>제14회 산업통상부 공공데이터 활용 아이디어 공모전</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/style.css') }}">
+    <script defer src="{{ url_for('static', path='/js/main.js') }}"></script>
+</head>
+<body>
+<header class="site-header">
+    <div class="header-inner">
+        <a href="#top" class="logo">
+            <img src="{{ url_for('static', path='/images/logo.png') }}" alt="산업통상부 공공데이터 활용 아이디어 공모전">
+        </a>
+
+        <nav class="gnb" aria-label="주요 메뉴">
+            <a href="#contest">공모정보</a>
+            <a href="#schedule">일정 및 제출정보</a>
+            <a href="#data">공공데이터</a>
+            <a href="#notice">공지사항</a>
+            <a href="#archive">공모전 아카이브</a>
+        </nav>
+
+        <a class="header-apply" href="#apply">신청하기</a>
+    </div>
+</header>
+
+<main id="top">
+    <section class="hero">
+        <div class="hero-network" aria-hidden="true"></div>
+
+        <div class="hero-inner">
+            <div class="hero-copy">
+                <h1>
+                    <span>제14회 산업통상자원부</span>
+                    <span>공공데이터 활용</span>
+                    <strong>아이디어 공모전</strong>
+                </h1>
+
+                <div class="hero-detail">
+                    <div class="hero-slogans">
+                        <p>공공 데이터로 견인하는 지역 활력</p>
+                        <p>AI 데이터로 도약하는 기업 성장</p>
+                    </div>
+                    <time>2026.03.30 - 07.06</time>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contest-panel" id="contest">
+        <div class="panel-inner">
+            <section class="recruit-date reveal">
+                <h2>모집일정</h2>
+                <p>2026. 03. 30 ~ 07. 06</p>
+            </section>
+
+            <section class="category-area" id="schedule">
+                <h2>공모부문</h2>
+                <p class="section-description">
+                    여러분의 상상력이 현실이 되는 곳,<br>
+                    자신에게 맞는 부문을 선택하여 도전 하세요
+                </p>
+
+                <div class="category-grid">
+                    <article class="category-card reveal">
+                        <div class="category-icon idea">✎</div>
+                        <h3>아이디어 기획</h3>
+                        <p>공공데이터를 활용한 창의적인<br>아이디어 제안</p>
+                        <a href="#apply">신청하기</a>
+                    </article>
+
+                    <article class="category-card reveal">
+                        <div class="category-icon product">♟</div>
+                        <h3>제품 및 서비스 개발</h3>
+                        <p>공공데이터를 활용한<br>실제 제품 및 서비스 개발</p>
+                        <a href="#apply">신청하기</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="benefits">
+                <h2>혜택</h2>
+
+                <div class="benefit-grid">
+                    <article class="benefit-card reveal">
+                        <div>
+                            <span>총 상금</span>
+                            <strong>5,700만원</strong>
+                        </div>
+                        <div class="medal">🏅</div>
+                    </article>
+
+                    <article class="benefit-card reveal">
+                        <div>
+                            <span>세미나 (26.05.20 수요일)</span>
+                            <strong>무료 창업교육</strong>
+                            <small>
+                                · 공공 데이터에서의 빅데이터 분석 및 사업화 멘토링<br>
+                                · 상세 시간은 공지사항을 통해 추후 공개 예정
+                            </small>
+                        </div>
+                        <div class="book">📒</div>
+                    </article>
+                </div>
+
+                <div class="contact">
+                    <span>문의&nbsp;&nbsp;070-4786-4086</span>
+                    <i></i>
+                    <span>이메일&nbsp;&nbsp;help@datacontest.kr</span>
+                    <i></i>
+                    <span>평일 9:00 ~ 18:00(주말 / 공휴일 휴무)</span>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <section class="apply-bar" id="apply">
+        <h2>지금 접수하기</h2>
+        <div>
+            <a href="#">공고문 다운로드 <span>↓</span></a>
+            <a href="#data">공공데이터 바로가기 <span>ⓘ</span></a>
+        </div>
+    </section>
+
+    <section class="sub-section white" id="data">
+        <p class="eyebrow">PUBLIC DATA</p>
+        <h2>공공데이터</h2>
+        <div class="data-cards">
+            <article><span>01</span><h3>산업 데이터</h3><p>산업통상 분야의 공개 데이터를 확인합니다.</p></article>
+            <article><span>02</span><h3>에너지 데이터</h3><p>전력·에너지 분야 공개 데이터를 확인합니다.</p></article>
+            <article><span>03</span><h3>AI 학습 데이터</h3><p>아이디어 개발에 활용할 수 있는 데이터를 확인합니다.</p></article>
+        </div>
+    </section>
+
+    <section class="sub-section navy" id="notice">
+        <p class="eyebrow">NOTICE</p>
+        <h2>공지사항</h2>
+        <div class="notice-list">
+            <a href="#"><b>공지</b><span>제14회 공공데이터 활용 아이디어 공모전 개최 안내</span><time>2026.03.30</time></a>
+            <a href="#"><b>자료</b><span>참가 신청서 및 제출 양식 안내</span><time>2026.03.30</time></a>
+            <a href="#"><b>교육</b><span>무료 창업교육 사전 신청 안내</span><time>2026.05.01</time></a>
+        </div>
+    </section>
+
+    <section class="sub-section white" id="archive">
+        <p class="eyebrow">ARCHIVE</p>
+        <h2>공모전 아카이브</h2>
+        <div class="archive-grid">
+            <article><strong>13th</strong><span>2025 수상작</span></article>
+            <article><strong>12th</strong><span>2024 수상작</span></article>
+            <article><strong>11th</strong><span>2023 수상작</span></article>
+        </div>
+    </section>
+</main>
+</body>
+</html>
